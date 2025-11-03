@@ -1,0 +1,15 @@
+{
+  "page_length_min": 1,
+  "page_length_max": 2,
+  "font_name": "Arial",
+  "font_size": 11,
+  "line_spacing": 1.0,
+  "paragraph_indent_mm": 1.25,
+  "margin_mm": 20,
+  "required_style": "Normal",
+  "allow_headings": false,
+  "allow_page_breaks": false,
+  "allow_auto_numbering": false,
+  "allow_page_numbers": false,
+  "allow_multiple_columns": false
+}
